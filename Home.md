@@ -6,4 +6,4 @@ Welcome to the Learn-To-Mod wiki! This is where you'll find a more organized lay
 
 [Creation Kit](https://github.com/LivelyDismay/Learn-To-Mod/wiki/Creation-Kit-Lessons)  
 
-[Miscellaneous Tutorials](https://github.com/LivelyDismay/Learn-To-Mod/wiki/Miscellaneous)  
+[NSFW Modding](https://github.com/LivelyDismay/Learn-To-Mod/wiki/Miscellaneous)  
