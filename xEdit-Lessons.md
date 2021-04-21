@@ -9,3 +9,5 @@
 [How to Properly Add and Patch Weapon Mods for Magnum Opus](https://github.com/LivelyDismay/Learn-To-Mod/blob/58b4e895fd7885a0bd703b3b86685961d479fd2e/lessons/Weapon%20Patching%20for%20Magnum%20Opus.md)
 
 [Let's Install a New Mod!](https://github.com/LivelyDismay/Learn-To-Mod/blob/58b4e895fd7885a0bd703b3b86685961d479fd2e/lessons/Install%20a%20New%20Mod.md)
+
+[Editing Grass in Skyrim - by Wartorle](https://github.com/LivelyDismay/Learn-To-Mod/blob/d6463f337d70cc8953e674fccedf9104feee6325/lessons/Editing%20Grass%20in%20Skyrim.md)
