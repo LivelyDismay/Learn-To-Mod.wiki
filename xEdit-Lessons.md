@@ -14,4 +14,4 @@
 
 [Conditions: How to Make Your Game a Unique Experience](https://github.com/LivelyDismay/Learn-To-Mod/blob/ae20498aa9f9ce8a146c9eb9346d19df08139408/lessons/Conditions.md)
 
-[ESL Flagging - How-To, Pros, and Cons](https://github.com/LivelyDismay/Learn-To-Mod/blob/19f7c8d14daddadc1a6c0ec5c1ac9189878a9fd6/lessons/ESLFlagging.md)
+[Flagging Plugins as ESL: How-To, Pros, and Cons](https://github.com/LivelyDismay/Learn-To-Mod/blob/19f7c8d14daddadc1a6c0ec5c1ac9189878a9fd6/lessons/ESLFlagging.md)
