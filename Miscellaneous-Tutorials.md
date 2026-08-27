@@ -1,2 +1,3 @@
   -  [DynDOLOD 3.0 and Grass Cache - by Althro](https://github.com/LivelyDismay/Learn-To-Mod/blob/main/lessons/DynDOLOD%203.0%20and%20Grass%20Cache.md)
-  -  [Compiling a Modlist for Wabbajack - by ForgottenGlory](https://github.com/LivelyDismay/Learn-To-Mod/blob/b8ef1ef6b0929d59657091dcb7101371974b17ab/lessons/Compiling%20a%20Modlist%20for%20Wabbajack.md)
+  -  [Compiling a Modlist for Wabbajack - by ForgottenGlory](https://github.com/LivelyDismay/Learn-To-Mod/blob/main/lessons/Compiling%20a%20Modlist%20for%20Wabbajack.md)
+  -  [Using LOOT](https://github.com/LivelyDismay/Learn-To-Mod/blob/main/lessons/usingloot.md)
